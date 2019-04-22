@@ -58,4 +58,35 @@ If you have different package to search by spring boot, then it must be explictl
 
 	/health  -- health information about your application
 
-	/info    -- Information aboyt your project
+	/info    -- Information about your project
+
+## To expose all actuator endpoints over HTTP
+management.endpoints.web.exposure.include=*
+
+## Exclude individual endpoints with a comma separated list
+management.endpoints.web.exposure.exclude=health,info
+
+## Get a list of beans
+http://localhost:8080/actuator/beans
+	
+## Applying security to actuator endpoints
+
+-spring-boot-starter-security
+
+## Application properties File
+
+* By default Spring boot reads information from a standard properties file (application.properties)
+* Your spring boot app can access properties using @Value
+
+@Value("${coach.name}")
+
+private String coachName;
+	
+@Value("${team.name}")
+
+private String teamName;
+
+## Configuring the Spring Boot Server
+* logging.level.org.springframework=DEBUG
+*  logging.level.org.hibernate=TRACE
+*  logging.level.com.luv2code=info (set logging level based on package name)
