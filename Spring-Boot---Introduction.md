@@ -90,3 +90,15 @@ private String teamName;
 * logging.level.org.springframework=DEBUG
 *  logging.level.org.hibernate=TRACE
 *  logging.level.com.luv2code=info (set logging level based on package name)
+
+## Log file name
+ logging.file=my-crazy-stuff.log
+ 
+## HTTP Server Port
+ server.port=7070
+ 
+## Context Path of the Application
+ servlet.servlet.context-path=/my-silly-app
+ 
+## default HTTP session time-out
+ servlet.servlet.session.timeout=15m
